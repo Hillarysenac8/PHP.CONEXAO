@@ -52,7 +52,7 @@ $cliente = $resultado->fetch_assoc();
                             <input type="text" class="form-control" id="exampleInputPassword1" name="cidade" value="<?php echo $cliente['cidade']; ?>">
                         </div>
 
-                        <button type="submit" class="btn btn-cadastrar">Cadastrar</button>
+                        <button type="submit" class="btn btn-cadastrar">Atualizar Cadastro</button>
     </form>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>

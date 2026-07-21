@@ -14,4 +14,6 @@ if ($conexao->query($sql)) {
 } else {
     echo "Erro ao salvar dados! ";
 }
+ 
+$conexao->query($sql);
 ?>
