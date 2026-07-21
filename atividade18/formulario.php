@@ -21,7 +21,7 @@
                 <input type="number" class="form-control" id="exampleInputPassword1" name="idade">
 
                 <div class="mb-3">
-                    <label for="exampleInputPassword1" class="form-label">Email</label>
+                    <label for="exampleInputPassword1" class="form-label">Email:</label>
                     <input type="Email" class="form-control" id="exampleInputPassword1" name="email">
 
                     <div class="mb-3">
