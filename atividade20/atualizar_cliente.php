@@ -2,6 +2,8 @@
 include "banco.php";
 
 $id = $_POST['id'];
+
+// Receber os dados digitados pelo usuario
 $nome = $_POST['nome'];
 $idade = $_POST['idade'];
 $email = $_POST['email'];
